@@ -4,12 +4,6 @@
 </p>
 
 <p align="center">
-  <a href="https://louaiportfolio.vercel.app/">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&pause=1200&color=A78BFA&center=true&vCenter=true&width=620&lines=LLMs+for+Cyber+Threat+Intelligence;Dark-web+data-leak+detection;AI+red+teaming+%E2%80%A2+Peak+%2355+on+Gray+Swan+Arena;CTF+player+%26+challenge+author+as+0xl1ch;Open+to+PhD+positions+in+security+research" alt="Typing SVG" />
-  </a>
-</p>
-
-<p align="center">
   <a href="https://louaiportfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-LOUAI%20OS-7c3aed?style=for-the-badge&logo=linux&logoColor=white" /></a>
   <a href="https://linkedin.com/in/louai-latreche"><img src="https://img.shields.io/badge/LinkedIn-louai--latreche-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
   <a href="mailto:louayltrch@gmail.com"><img src="https://img.shields.io/badge/Email-Contact%20me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
