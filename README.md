@@ -63,7 +63,7 @@ languages: [Arabic (native), English (C1), French (B2)]
 
 <table>
 <tr>
-<td align="center" width="25%"><h3>#55</h3><b>Gray Swan Arena</b><br/><sub>Peak global rank · AI red teaming<br/>157 attacks · $1,600 prizes</sub></td>
+<td align="center" width="25%"><h3>#55</h3><b>Gray Swan Arena</b><br/><sub>Peak global rank · AI red teaming · Jan 2025 – Nov 2026<br/>157 attacks · $1,600 prizes</sub></td>
 <td align="center" width="25%"><h3>4th</h3><b>Pearl CTF 2025</b><br/><sub>International · 456 teams<br/>with CascRoot</sub></td>
 <td align="center" width="25%"><h3>2nd</h3><b>Data Bounty 2025</b><br/><sub>Datathon<br/>with Data Saiyans</sub></td>
 <td align="center" width="25%"><h3>5th</h3><b>Ingehack · CTF Eldjazaïr</b><br/><sub>2025<br/>+ 10th Hackfinity (THM)</sub></td>
